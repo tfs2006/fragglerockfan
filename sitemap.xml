@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     <!-- Homepage -->
     <url>
         <loc>https://fragglerockfan.com/</loc>
@@ -21,6 +21,8 @@
         <lastmod>2026-02-26</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
+        <image:image><image:loc>https://fragglerockfan.com/assets/images/fraggle-rock-characters-group-sketch.webp</image:loc><image:title>Fraggle Rock characters group picture pencil sketch</image:title></image:image>
+        <image:image><image:loc>https://fragglerockfan.com/assets/images/fraggle-rock-full-cast-pencil-art.webp</image:loc><image:title>Fraggle Rock full cast pencil art</image:title></image:image>
     </url>
     
     <url>
@@ -273,5 +275,29 @@
         <lastmod>2026-02-26</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://fragglerockfan.com/characters/marjory-the-trash-heap.html</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://fragglerockfan.com/characters/junior-gorg.html</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://fragglerockfan.com/coloring-pages.html</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://fragglerockfan.com/where-to-watch.html</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
     </url>
 </urlset>
